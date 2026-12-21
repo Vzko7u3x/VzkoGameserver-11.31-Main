@@ -61,7 +61,7 @@ Some paths are hardcoded in the source (for example `stw_mission.txt`). Adjust t
 
 - **Vzko**: project author
 - [MinHook](https://github.com/TsudaKageyu/minhook)
-- SDK generated with Dumpspace / CppSDK
+- SDK generated with Dumpspace / CppSDK use dumper7
 
 ## Disclaimer
 
