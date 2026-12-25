@@ -66,3 +66,7 @@ Some paths are hardcoded in the source (for example `stw_mission.txt`). Adjust t
 ## Disclaimer
 
 Educational project, not affiliated with Epic Games. Fortnite is a trademark of Epic Games, Inc.
+
+## OTHER
+
+The AI (claude) Skid  a gameserver sorry for all and thank to person say to me.
